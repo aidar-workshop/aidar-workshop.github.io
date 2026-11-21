@@ -32,7 +32,7 @@ render() {  # render <output> <query>
     --force-device-scale-factor=2 \
     --window-size=1200,630 \
     --screenshot="$1" \
-    --virtual-time-budget=5000 \
+    --virtual-time-budget=20000 \
     "http://127.0.0.1:$port/2026/assets/brand/og-card.html$2" >/dev/null 2>&1
   [ -s "$1" ] || { echo "render produced no file: $1" >&2; exit 1; }
   echo "wrote $1"

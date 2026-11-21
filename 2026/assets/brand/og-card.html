@@ -114,10 +114,10 @@
       /* The programme only exists on the lineup variant. */
       .programme { display: none; }
 
-      /* Six portraits across the 1072px inside the plate's padding: 156px each
-         with 22px gaps is 1046px. That still leaves room under them for the
-         affiliations, so the card carries who is speaking and where they are
-         from. */
+      /* Ten portraits across the 1072px inside the plate's padding: 96px each
+         with 12px gaps is 1068px. Names and affiliations are set small so they
+         still fit under each portrait, so the card carries who is speaking and
+         where they are from. */
       body.lineup .plate { justify-content: flex-start; padding-top: 36px; }
       body.lineup .kicker { margin-bottom: 12px; font-size: 16px; }
       body.lineup .wordmark { font-size: 132px; }
@@ -140,10 +140,10 @@
       .strip {
         display: flex;
         justify-content: center;
-        gap: 22px;
+        gap: 12px;
       }
 
-      .strip figure { width: 156px; margin: 0; }
+      .strip figure { width: 96px; margin: 0; }
 
       /* Matches the portraits on the site: hairline, 8px radius, square crop. */
       .strip img {
@@ -158,10 +158,10 @@
       }
 
       .strip figcaption {
-        margin-top: 10px;
+        margin-top: 8px;
         color: var(--ink);
         font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        font-size: 15px;
+        font-size: 12.5px;
         font-weight: 600;
         line-height: 1.3;
       }
@@ -170,6 +170,7 @@
         display: block;
         margin-top: 1px;
         color: var(--muted);
+        font-size: 11.5px;
         font-weight: 400;
       }
 
@@ -201,16 +202,32 @@
               <figcaption>Kaeli Rizzo<span class="where">Cold Spring Harbor Laboratory</span></figcaption>
             </figure>
             <figure>
-              <img src="../speakers/kexin-huang.jpg" alt="">
-              <figcaption>Kexin Huang<span class="where">Phylo / Biomni</span></figcaption>
-            </figure>
-            <figure>
               <img src="../speakers/eric-durand.jpg" alt="">
               <figcaption>Eric Durand<span class="where">Rivercell</span></figcaption>
             </figure>
             <figure>
+              <img src="../speakers/kexin-huang.jpg" alt="">
+              <figcaption>Kexin Huang<span class="where">Phylo / Biomni</span></figcaption>
+            </figure>
+            <figure>
+              <img src="../speakers/laura-martens.jpg" alt="">
+              <figcaption>Laura Martens<span class="where">Bioptimus</span></figcaption>
+            </figure>
+            <figure>
+              <img src="../speakers/fabio-boniolo.jpg" alt="">
+              <figcaption>Fabio Boniolo<span class="where">Polyphron</span></figcaption>
+            </figure>
+            <figure>
+              <img src="../speakers/matthew-osman.webp" alt="">
+              <figcaption>Matthew Osman<span class="where">Polyphron</span></figcaption>
+            </figure>
+            <figure>
               <img src="../speakers/pooja-rao.jpg" alt="">
               <figcaption>Pooja Rao<span class="where">Google Research</span></figcaption>
+            </figure>
+            <figure>
+              <img src="../speakers/annalisa-pawlosky.jpg" alt="">
+              <figcaption>Annalisa Pawlosky<span class="where">Google Research</span></figcaption>
             </figure>
           </div>
         </div>
