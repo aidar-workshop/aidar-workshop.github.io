@@ -114,16 +114,15 @@
       /* The programme only exists on the lineup variant. */
       .programme { display: none; }
 
-      /* Ten portraits across the 1072px inside the plate's padding: 96px each
-         with 12px gaps is 1068px. Names and affiliations are set small so they
-         still fit under each portrait, so the card carries who is speaking and
-         where they are from. */
-      body.lineup .plate { justify-content: flex-start; padding-top: 36px; }
-      body.lineup .kicker { margin-bottom: 12px; font-size: 16px; }
-      body.lineup .wordmark { font-size: 132px; }
-      body.lineup .rule { margin: 12px 0 10px; width: 116px; }
-      body.lineup .tagline { font-size: 24px; }
-      body.lineup .programme { display: block; width: 100%; margin-top: 20px; }
+      /* Two rows of speakers, as on the site: the four invited talks, then the
+         six short talks. Two rows only fit above the footline with the
+         wordmark set smaller here than on the clean card. */
+      body.lineup .plate { justify-content: flex-start; padding-top: 24px; }
+      body.lineup .kicker { margin-bottom: 8px; font-size: 14px; }
+      body.lineup .wordmark { font-size: 84px; }
+      body.lineup .rule { margin: 10px 0 8px; width: 96px; }
+      body.lineup .tagline { font-size: 21px; }
+      body.lineup .programme { display: block; width: 100%; margin-top: 14px; }
 
       .group + .group { margin-top: 14px; }
 
@@ -140,10 +139,12 @@
       .strip {
         display: flex;
         justify-content: center;
-        gap: 12px;
+        gap: 16px;
       }
 
-      .strip figure { width: 96px; margin: 0; }
+      .strip + .strip { margin-top: 12px; }
+
+      .strip figure { width: 94px; margin: 0; }
 
       /* Matches the portraits on the site: hairline, 8px radius, square crop. */
       .strip img {
@@ -187,7 +188,7 @@
 
       <div class="programme">
         <div class="group">
-          <h2>Invited speakers</h2>
+          <h2>Speakers</h2>
           <div class="strip">
             <figure>
               <img src="../speakers/max-welling.jpg" alt="">
@@ -197,6 +198,16 @@
               <img src="../speakers/xinyi-zhang.jpg" alt="">
               <figcaption>Xinyi Zhang<span class="where">Aithyra</span></figcaption>
             </figure>
+            <figure>
+              <img src="../speakers/pooja-rao.jpg" alt="">
+              <figcaption>Pooja Rao<span class="where">Google Research</span></figcaption>
+            </figure>
+            <figure>
+              <img src="../speakers/annalisa-pawlosky.jpg" alt="">
+              <figcaption>Annalisa Pawlosky<span class="where">Google Research</span></figcaption>
+            </figure>
+          </div>
+          <div class="strip">
             <figure>
               <img src="../speakers/kaeli-rizzo.jpg" alt="">
               <figcaption>Kaeli Rizzo<span class="where">Cold Spring Harbor Laboratory</span></figcaption>
@@ -220,14 +231,6 @@
             <figure>
               <img src="../speakers/matthew-osman.webp" alt="">
               <figcaption>Matthew Osman<span class="where">Polyphron</span></figcaption>
-            </figure>
-            <figure>
-              <img src="../speakers/pooja-rao.jpg" alt="">
-              <figcaption>Pooja Rao<span class="where">Google Research</span></figcaption>
-            </figure>
-            <figure>
-              <img src="../speakers/annalisa-pawlosky.jpg" alt="">
-              <figcaption>Annalisa Pawlosky<span class="where">Google Research</span></figcaption>
             </figure>
           </div>
         </div>

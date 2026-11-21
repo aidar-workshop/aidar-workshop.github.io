@@ -208,9 +208,9 @@ ul {
   margin-top: 0.85rem;
 }
 
+/* Same size as the other section headings (Overview, Key dates). */
 .people-group h2 {
-  margin-bottom: 0.45rem;
-  font-size: 0.9rem;
+  margin-bottom: 0.6rem;
   text-align: center;
 }
 
@@ -219,15 +219,17 @@ ul {
   gap: 0.65rem;
 }
 
-/* Ten speakers in two rows of five, Max Welling, Xinyi Zhang and Pooja Rao
-   first. 720px fits five 130px portraits (692px with the gaps) but not six
-   (832px), the same width the panelists use. */
+/* Two rows, each its own strip: the four invited talks, then the six short
+   talks. Six 130px portraits take 832px with the gaps, inside the 980px block,
+   so each row stays whole on a desktop and wraps only on narrow screens. */
 .people-strip.invited {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  max-width: 720px;
-  margin: 0 auto;
+}
+
+.people-strip.invited + .people-strip.invited {
+  margin-top: 0.75rem;
 }
 
 .people-strip.invited figure {
@@ -335,13 +337,6 @@ ul {
   text-align: center;
 }
 
-.people-note {
-  margin: 0 0 0.7rem;
-  color: var(--muted);
-  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.78rem;
-  text-align: center;
-}
 
 .date-grid {
   display: grid;
@@ -637,15 +632,26 @@ td:first-child {
   white-space: nowrap;
 }
 
-/* A panel's line-up, on its own line under the title, in the same muted sans
-   as the times, so the title reads as the session and the names as who is
-   on it. */
-.sched-people {
-  display: block;
-  margin-top: 0.12rem;
+/* A panel row splits in two: the session title on the left, who runs it and
+   who sits on it on the right, in the muted sans of the times. */
+.sched-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.2rem 1.25rem;
+}
+
+.sched-panel-people {
+  display: grid;
+  gap: 0.15rem;
   color: var(--muted);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.8rem;
+}
+
+.sched-panel-people b {
+  margin-right: 0.3rem;
+  color: var(--ink);
+  font-weight: 600;
 }
 
 .dates-table {
@@ -725,6 +731,10 @@ footer p:last-child {
 
   .date-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sched-panel {
+    grid-template-columns: 1fr;
   }
 
   .people-strip.invited,

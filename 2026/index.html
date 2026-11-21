@@ -30,13 +30,13 @@
       property="og:description"
       content="A NeurIPS 2026 workshop in Paris on how scientific data should be organized for models and agents, and how evaluations should determine where frontier models are reliable."
     >
-    <meta property="og:image" content="https://aidar-workshop.github.io/2026/assets/brand/aidar-og-lineup.png?v=5f659a51">
+    <meta property="og:image" content="https://aidar-workshop.github.io/2026/assets/brand/aidar-og-lineup.png?v=948b68b0">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="2400">
     <meta property="og:image:height" content="1260">
     <meta
       property="og:image:alt"
-      content="AIDaR, set with the Eiffel Tower as its A, above portraits of the ten invited speakers: Max Welling, Xinyi Zhang, Kaeli Rizzo, Eric Durand, Kexin Huang, Laura Martens, Fabio Boniolo, Matthew Osman, Pooja Rao and Annalisa Pawlosky."
+      content="AIDaR, set with the Eiffel Tower as its A, above portraits of the ten speakers in two rows: Max Welling, Xinyi Zhang, Pooja Rao and Annalisa Pawlosky; then Kaeli Rizzo, Eric Durand, Kexin Huang, Laura Martens, Fabio Boniolo and Matthew Osman."
     >
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="AIDaR: AI Data Readiness for Scientific Discovery">
@@ -44,7 +44,7 @@
       name="twitter:description"
       content="A NeurIPS 2026 workshop in Paris on scientific data infrastructure and evaluations for reliable scientific AI systems."
     >
-    <meta name="twitter:image" content="https://aidar-workshop.github.io/2026/assets/brand/aidar-og-lineup.png?v=5f659a51">
+    <meta name="twitter:image" content="https://aidar-workshop.github.io/2026/assets/brand/aidar-og-lineup.png?v=948b68b0">
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -70,11 +70,11 @@
         </div>
         <nav class="quick-links" aria-label="Page sections">
           <a href="#dates">Dates</a>
+          <a href="#schedule">Schedule</a>
           <a href="#speakers">Speakers</a>
           <a href="#details">Workshop details</a>
-          <a href="#cfp">Call for papers</a>
           <a href="#accepted">Accepted papers</a>
-          <a href="#schedule">Schedule</a>
+          <a href="#cfp">Call for papers</a>
           <a href="#organizers">Organizers</a>
         </nav>
       </header>
@@ -118,29 +118,38 @@
         </div>
       </section>
 
-      <section class="abstract-block" id="abstract">
-        <h2>Overview</h2>
-        <p>
-          Scientific AI is moving from curated prediction tasks toward
-          <strong>systems that work directly with experimental data</strong>:
-          foundation models, retrieval systems, and agents that query scientific
-          knowledge, run analyses, and support follow-up decisions.
-        </p>
-        <p>
-          AIDaR focuses on two problems in this transition &mdash; <strong>how
-          scientific data should be organized so models and agents can use
-          it</strong>, and <strong>how evaluations should determine where
-          frontier models are reliable</strong>. The workshop brings together
-          researchers, industry scientists, and engineers building scientific
-          data systems, foundation models, agents, biomedical evaluations, and
-          industrial assay platforms.
-        </p>
+      <section class="section" id="schedule">
+        <h2>Tentative schedule</h2>
+        <table>
+          <tbody>
+            <tr><td>09:00</td><td>Opening remarks</td></tr>
+            <tr><td>09:05</td><td>Talk: Max Welling (University of Amsterdam)</td></tr>
+            <tr><td>09:35</td><td>Talk: Xinyi Zhang (Aithyra)</td></tr>
+            <tr><td>10:00</td><td>Poster Session I and Coffee</td></tr>
+            <tr><td>10:50</td><td>Talk: Kaeli Rizzo (Cold Spring Harbor Laboratory)</td></tr>
+            <tr><td>11:05</td><td>Talk: Eric Durand (Rivercell)</td></tr>
+            <tr><td>11:20</td><td>Spotlights</td></tr>
+            <tr><td>11:50</td><td><div class="sched-panel"><span class="sched-panel-title">Panel 1: Benchmarking AI on practical biology</span><span class="sched-panel-people"><span><b>Moderator</b> Chris Zou (LatchBio)</span><span><b>Panelists</b> Pablo Meyer Rojas, Jon Laurent, Karin Hrovatin, Hasan Poonawala</span></span></div></td></tr>
+            <tr><td>12:30</td><td>Lunch</td></tr>
+            <tr><td>13:30</td><td>Talk: Kexin Huang (Phylo / Biomni)</td></tr>
+            <tr><td>13:50</td><td>Talk: Laura Martens (Bioptimus)</td></tr>
+            <tr><td>14:10</td><td>Spotlights</td></tr>
+            <tr><td>14:40</td><td><div class="sched-panel"><span class="sched-panel-title">Panel 2: Engineering assay data systems that models and agents can use</span><span class="sched-panel-people"><span><b>Moderator</b> Ernst Schmid (Manifold Bio)</span><span><b>Panelists</b> James McGann, Leonard McCline, Stefan Harrer</span></span></div></td></tr>
+            <tr><td>15:20</td><td>Spotlights</td></tr>
+            <tr><td>15:50</td><td>Poster Session II and Coffee</td></tr>
+            <tr><td>16:50</td><td>Talk: Fabio Boniolo and Matthew Osman (Polyphron)</td></tr>
+            <tr><td>17:10</td><td>Talk: Pooja Rao (Google Research)</td></tr>
+            <tr><td>17:35</td><td>Fireside chat with Annalisa Pawlosky (Google Research)</td></tr>
+            <tr><td>17:50</td><td>Closing remarks</td></tr>
+          </tbody>
+        </table>
       </section>
 
       <section class="people-block" id="speakers" aria-label="Speakers and panelists">
-        <p class="people-note">Final speakers and panelists</p>
         <div class="people-group">
-          <h2>Invited speakers</h2>
+          <h2>Speakers</h2>
+          <!-- Invited talks on the first row, short talks on the second; each row is
+               its own strip so the split holds at any width the row fits. -->
           <div class="people-strip invited">
             <figure>
               <img src="assets/speakers/max-welling.jpg" alt="Max Welling">
@@ -154,6 +163,12 @@
               <img src="assets/speakers/pooja-rao.jpg" alt="Pooja Rao">
               <figcaption><strong><a href="https://www.linkedin.com/in/raopooja">Pooja Rao</a></strong><span>Google Research</span></figcaption>
             </figure>
+            <figure>
+              <img src="assets/speakers/annalisa-pawlosky.jpg" alt="Annalisa Pawlosky">
+              <figcaption><strong><a href="https://www.linkedin.com/in/annalisa-pawlosky-bb7579178">Annalisa Pawlosky</a></strong><span>Google Research</span></figcaption>
+            </figure>
+          </div>
+          <div class="people-strip invited">
             <figure>
               <img src="assets/speakers/kaeli-rizzo.jpg" alt="Kaeli Rizzo">
               <figcaption><strong><a href="https://www.linkedin.com/in/kaeli-rizzo/">Kaeli Rizzo</a></strong><span>Cold Spring Harbor Laboratory</span></figcaption>
@@ -177,10 +192,6 @@
             <figure>
               <img src="assets/speakers/matthew-osman.webp" alt="Matthew Osman">
               <figcaption><strong><a href="https://www.linkedin.com/in/matthew-osman-36b658110">Matthew Osman</a></strong><span>Polyphron</span></figcaption>
-            </figure>
-            <figure>
-              <img src="assets/speakers/annalisa-pawlosky.jpg" alt="Annalisa Pawlosky">
-              <figcaption><strong><a href="https://www.linkedin.com/in/annalisa-pawlosky-bb7579178">Annalisa Pawlosky</a></strong><span>Google Research</span></figcaption>
             </figure>
           </div>
         </div>
@@ -228,6 +239,25 @@
         </div>
       </section>
 
+      <section class="abstract-block" id="abstract">
+        <h2>Overview</h2>
+        <p>
+          Scientific AI is moving from curated prediction tasks toward
+          <strong>systems that work directly with experimental data</strong>:
+          foundation models, retrieval systems, and agents that query scientific
+          knowledge, run analyses, and support follow-up decisions.
+        </p>
+        <p>
+          AIDaR focuses on two problems in this transition &mdash; <strong>how
+          scientific data should be organized so models and agents can use
+          it</strong>, and <strong>how evaluations should determine where
+          frontier models are reliable</strong>. The workshop brings together
+          researchers, industry scientists, and engineers building scientific
+          data systems, foundation models, agents, biomedical evaluations, and
+          industrial assay platforms.
+        </p>
+      </section>
+
       <section class="section" id="details">
         <h2>Workshop details</h2>
         <div class="two-col">
@@ -260,10 +290,36 @@
 
         <h3 class="details-format-heading">Format</h3>
         <div class="program-grid" id="program">
-          <p><strong>Structure.</strong> Invited talks, six contributed orals, two moderated panels, poster and demo sessions, and a fireside chat.</p>
+          <p><strong>Structure.</strong> Invited talks, short talks, six spotlights, two moderated panels, two poster sessions, and a fireside chat.</p>
           <p><strong>Talks.</strong> Invited talks open with scientific data systems and ground the evaluation discussions in biomedical data.</p>
           <p><strong>Panels.</strong> Panel 1 asks how to build evaluations that approximate real scientific work rather than ranking models on static benchmarks. Panel 2 covers the infrastructure that makes experimental data usable by scientific AI systems.</p>
-          <p><strong>Contributed work.</strong> Six accepted papers are presented as 15-minute orals. Accepted papers with an in-person presenter are presented as posters during the two poster and demo sessions.</p>
+          <p><strong>Contributed work.</strong> Six accepted papers are presented as 15-minute spotlights. Accepted papers with an in-person presenter are presented as posters during the two poster sessions.</p>
+        </div>
+      </section>
+
+      <!-- What accepted authors were sent by email, kept here so the deadline
+           and the poster size can be checked without digging out the message. -->
+      <section class="section" id="accepted">
+        <h2>Accepted papers</h2>
+        <div class="two-col">
+          <div>
+            <h3>Camera-ready</h3>
+            <ul class="key-list">
+              <li>Upload the final paper through OpenReview by <strong>November 20, 2026, 11:59 p.m. AoE</strong>.</li>
+              <li>Papers may be extended to 9 pages, excluding references and appendices.</li>
+              <li>Use the official <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook">NeurIPS 2026 formatting guidelines</a>.</li>
+              <li>Please address relevant reviewer feedback in the final version.</li>
+              <li>AIDaR is non-archival: accepted papers will not appear in the NeurIPS proceedings.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Posters</h3>
+            <ul class="key-list">
+              <li>Accepted papers with an in-person presenter are presented as posters.</li>
+              <li>Format: <strong>portrait, 61 cm (W) &times; 85 cm (H)</strong>.</li>
+              <li>See the <a href="https://neurips.cc/Conferences/2026/PosterInstructions">NeurIPS 2026 poster instructions</a> for printing and other details.</li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -304,59 +360,6 @@
             </ul>
           </div>
         </div>
-      </section>
-
-      <!-- What accepted authors were sent by email, kept here so the deadline
-           and the poster size can be checked without digging out the message. -->
-      <section class="section" id="accepted">
-        <h2>Accepted papers</h2>
-        <div class="two-col">
-          <div>
-            <h3>Camera-ready</h3>
-            <ul class="key-list">
-              <li>Upload the final paper through OpenReview by <strong>November 20, 2026, 11:59 p.m. AoE</strong>.</li>
-              <li>Papers may be extended to 9 pages, excluding references and appendices.</li>
-              <li>Use the official <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook">NeurIPS 2026 formatting guidelines</a>.</li>
-              <li>Please address relevant reviewer feedback in the final version.</li>
-              <li>AIDaR is non-archival: accepted papers will not appear in the NeurIPS proceedings.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Posters</h3>
-            <ul class="key-list">
-              <li>Accepted papers with an in-person presenter are presented as posters.</li>
-              <li>Format: <strong>portrait, 61 cm (W) &times; 85 cm (H)</strong>.</li>
-              <li>See the <a href="https://neurips.cc/Conferences/2026/PosterInstructions">NeurIPS 2026 poster instructions</a> for printing and other details.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="schedule">
-        <h2>Tentative schedule</h2>
-        <table>
-          <tbody>
-            <tr><td>09:00</td><td>Opening remarks</td></tr>
-            <tr><td>09:05</td><td>Talk: Max Welling (University of Amsterdam)</td></tr>
-            <tr><td>09:35</td><td>Talk: Xinyi Zhang (Aithyra)</td></tr>
-            <tr><td>10:00</td><td>Poster and demo session, coffee</td></tr>
-            <tr><td>10:50</td><td>Talk: Kaeli Rizzo (Cold Spring Harbor Laboratory)</td></tr>
-            <tr><td>11:05</td><td>Talk: Eric Durand (Rivercell)</td></tr>
-            <tr><td>11:20</td><td>Contributed orals 1&ndash;2</td></tr>
-            <tr><td>11:50</td><td>Panel 1: Benchmarking AI on practical biology<span class="sched-people">Moderator: Chris Zou (LatchBio)</span><span class="sched-people">Pablo Meyer Rojas, Jon Laurent, Karin Hrovatin, Hasan Poonawala</span></td></tr>
-            <tr><td>12:30</td><td>Lunch</td></tr>
-            <tr><td>13:30</td><td>Talk: Kexin Huang (Phylo / Biomni)</td></tr>
-            <tr><td>13:50</td><td>Talk: Laura Martens (Bioptimus)</td></tr>
-            <tr><td>14:10</td><td>Contributed orals 3&ndash;4</td></tr>
-            <tr><td>14:40</td><td>Panel 2: Engineering assay data systems that models and agents can use<span class="sched-people">Moderator: Ernst Schmid (Manifold Bio)</span><span class="sched-people">James McGann, Leonard McCline, Stefan Harrer</span></td></tr>
-            <tr><td>15:20</td><td>Contributed orals 5&ndash;6</td></tr>
-            <tr><td>15:50</td><td>Poster and demo session, coffee</td></tr>
-            <tr><td>16:50</td><td>Talk: Fabio Boniolo and Matthew Osman (Polyphron)</td></tr>
-            <tr><td>17:10</td><td>Talk: Pooja Rao (Google Research)</td></tr>
-            <tr><td>17:35</td><td>Fireside chat with Annalisa Pawlosky (Google Research)</td></tr>
-            <tr><td>17:50</td><td>Closing remarks</td></tr>
-          </tbody>
-        </table>
       </section>
 
       <section class="section organizer-section" id="organizers">
