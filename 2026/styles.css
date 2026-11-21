@@ -197,23 +197,6 @@ ul {
   margin-bottom: 0;
 }
 
-.people-block {
-  /* 980px is the width the organizers row runs at: seven 130px portraits
-     across. */
-  max-width: 980px;
-  margin: 0.75rem auto 0.95rem;
-}
-
-.people-group + .people-group {
-  margin-top: 0.85rem;
-}
-
-/* Same size as the other section headings (Overview, Key dates). */
-.people-group h2 {
-  margin-bottom: 0.6rem;
-  text-align: center;
-}
-
 .people-strip {
   display: grid;
   gap: 0.65rem;
@@ -632,26 +615,100 @@ td:first-child {
   white-space: nowrap;
 }
 
-/* A panel row splits in two: the session title on the left, who runs it and
-   who sits on it on the right, in the muted sans of the times. */
-.sched-panel {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 0.2rem 1.25rem;
+
+/* The day as a list of slots: when, what kind of slot, and what happens.
+   Breaks sit on a tinted band so the sessions between them read as blocks. */
+.agenda {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
 }
 
-.sched-panel-people {
+.agenda-item {
   display: grid;
-  gap: 0.15rem;
+  grid-template-columns: 7.2rem 6.6rem minmax(0, 1fr);
+  gap: 0 1rem;
+  align-items: baseline;
+  padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.agenda-time {
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.agenda-kind {
+  color: var(--accent);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.agenda-body strong {
+  font-weight: 600;
+}
+
+.agenda-aff {
+  margin-left: 0.45rem;
+  color: var(--muted);
+}
+
+.agenda-people {
+  display: block;
+  margin-top: 0.2rem;
   color: var(--muted);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.8rem;
 }
 
-.sched-panel-people b {
+.agenda-people b {
   margin-right: 0.3rem;
   color: var(--ink);
   font-weight: 600;
+}
+
+.agenda-break {
+  background: var(--wash);
+}
+
+.agenda-break .agenda-kind,
+.agenda-break .agenda-body {
+  color: var(--muted);
+}
+
+/* Speakers and panelists are sections like the rest, with their portraits
+   centred under the heading. Each panel's line-up sits under its title. */
+.people-section .people-strip {
+  margin: 0 auto;
+}
+
+.panel-label {
+  margin: 0.9rem 0 0.55rem;
+  color: var(--accent);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.people-section h2 + .panel-label {
+  margin-top: 0.2rem;
+}
+
+.people-strip .role {
+  margin-top: 0.1rem;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.62rem;
 }
 
 .dates-table {
@@ -733,8 +790,21 @@ footer p:last-child {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .sched-panel {
-    grid-template-columns: 1fr;
+  .agenda-item {
+    grid-template-columns: 6.4rem minmax(0, 1fr);
+  }
+
+  .agenda-time {
+    grid-row: span 2;
+  }
+
+  .agenda-kind,
+  .agenda-body {
+    grid-column: 2;
+  }
+
+  .agenda-kind:empty {
+    display: none;
   }
 
   .people-strip.invited,
