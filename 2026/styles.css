@@ -15,8 +15,8 @@ body {
   color: var(--ink);
   background: #fff;
   font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
-  font-size: 14px;
-  line-height: 1.45;
+  font-size: 16px;
+  line-height: 1.6;
 }
 
 .page {
@@ -40,12 +40,13 @@ footer {
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
+/* NeurIPS keeps its own casing, so the kicker is set as written, not in caps. */
 .kicker {
-  margin: 0 0 0.25rem;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  margin: 0 0 0.35rem;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
 }
 
 h1,
@@ -53,6 +54,19 @@ h2,
 h3,
 p {
   margin-top: 0;
+}
+
+/* Headings and panel titles break into even lines rather than leave one word
+   alone; paragraphs avoid a lone last word. */
+h1,
+h2,
+h3,
+.agenda-panel .agenda-body strong {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
 }
 
 h1 {
@@ -64,19 +78,19 @@ h1 {
 }
 
 h2 {
-  margin: 0 0 0.55rem;
-  font-size: 1.22rem;
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
   line-height: 1.2;
 }
 
 h3 {
-  margin: 0.7rem 0 0.25rem;
-  font-size: 1rem;
-  line-height: 1.25;
+  margin: 1.1rem 0 0.35rem;
+  font-size: 1.125rem;
+  line-height: 1.3;
 }
 
 p {
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.75rem;
 }
 
 ul {
@@ -122,7 +136,7 @@ ul {
 .tagline {
   margin-bottom: 0.35rem;
   color: var(--muted);
-  font-size: 1.1rem;
+  font-size: 1.125rem;
 }
 
 .subtitle {
@@ -131,68 +145,60 @@ ul {
   font-weight: 700;
 }
 
-/* When and where, set larger than the rest of the header because they are
-   what a visitor comes for. The venue changed after it was announced, so it
-   carries a small Update mark. */
-.event-line {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: baseline;
-  gap: 0.2rem 0.65rem;
-  margin: 0.9rem 0 0.15rem;
-  color: var(--ink);
+/* When and where: the two things a visitor comes for, so after the title they
+   are the largest type in the header, each on its own line. The venue changed
+   after it was announced, so it carries an Update mark; it links to the map. */
+.event {
+  margin: 1.5rem 0 1.25rem;
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 1.25rem;
-  font-weight: 600;
 }
 
-.event-sep {
-  color: var(--muted);
-  font-weight: 400;
+.event-date,
+.event-venue {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.event-venue a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+.event-venue a:hover {
+  text-decoration-color: var(--accent);
 }
 
 .event-update {
   position: relative;
-  top: -0.12em;
-  margin-right: 0.45rem;
-  padding: 0.1rem 0.42rem;
+  top: -0.15em;
+  margin-right: 0.5rem;
+  padding: 0.12rem 0.5rem;
   border: 1px solid var(--accent);
   border-radius: 999px;
   color: var(--accent);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.02em;
 }
 
 .event-sub {
-  margin: 0 0 1rem;
+  margin: 0.5rem 0 0;
   color: var(--muted);
-  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.8rem;
-}
-
-/* On a phone the line wraps. Stack the date over the venue rather than leave
-   the separator hanging at the end of the first line. */
-@media (max-width: 560px) {
-  .event-line {
-    flex-direction: column;
-    align-items: center;
-    gap: 0.1rem;
-  }
-
-  .event-sep {
-    display: none;
-  }
+  font-size: 0.875rem;
 }
 
 .quick-links {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.55rem;
-  margin: -0.25rem 0 0.95rem;
-  font-size: 0.78rem;
+  gap: 0.35rem 1.25rem;
+  margin: 0 0 1.75rem;
+  font-size: 0.9375rem;
 }
 
 .quick-links a {
@@ -204,10 +210,12 @@ ul {
   text-decoration: underline;
 }
 
+/* The vision reads like a paper's abstract: centred, and kept to a measure of
+   about 75 characters so it can be read rather than scanned. The section after
+   it draws the rule below. */
 .abstract-block {
-  padding: 0.9rem 0 0.8rem;
+  padding: 1.75rem 0 1.6rem;
   border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
 }
 
 .abstract-block h2 {
@@ -215,7 +223,8 @@ ul {
 }
 
 .abstract-block p {
-  margin-bottom: 0.7rem;
+  max-width: 38rem;
+  margin: 0 auto 0.85rem;
 }
 
 .abstract-block p:last-child {
@@ -224,12 +233,13 @@ ul {
 
 .people-strip {
   display: grid;
-  gap: 0.65rem;
+  gap: 1.25rem 1rem;
 }
 
-/* Two rows, each its own strip: the four invited talks, then the six short
-   talks. Six 130px portraits take 832px with the gaps, inside the 980px block,
-   so each row stays whole on a desktop and wraps only on narrow screens. */
+/* Two rows, each its own strip: the four invited talks, set larger, then the
+   six short talks. Six 132px portraits take 872px with the gaps, inside the
+   1040px column, so each row stays whole on a desktop and wraps only on
+   narrow screens. */
 .people-strip.invited {
   display: flex;
   flex-wrap: wrap;
@@ -237,11 +247,15 @@ ul {
 }
 
 .people-strip.invited + .people-strip.invited {
-  margin-top: 0.75rem;
+  margin-top: 1.75rem;
 }
 
 .people-strip.invited figure {
-  width: 130px;
+  width: 132px;
+}
+
+.people-strip.invited.lead figure {
+  width: 160px;
 }
 
 .people-strip.advisors {
@@ -253,23 +267,23 @@ ul {
 }
 
 .people-strip.advisors figure {
-  width: 130px;
+  width: 132px;
 }
 
 /* The panelists are listed panel by panel — five on the first panel, four on
    the second — and the width is set so each panel takes a row of its own.
-   720px fits five 130px portraits (692px with the gaps) but not six (832px).
+   760px fits five 132px portraits (724px with the gaps) but not six (872px).
    The width has to be revisited whenever a panel's line-up changes. */
 .people-strip.panelists {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  max-width: 720px;
+  max-width: 760px;
   margin: 0 auto;
 }
 
 .people-strip.panelists figure {
-  width: 130px;
+  width: 132px;
 }
 
 .people-strip.organizers {
@@ -309,11 +323,11 @@ ul {
 }
 
 .people-strip figcaption {
-  margin-top: 0.34rem;
+  margin-top: 0.55rem;
   color: var(--muted);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.72rem;
-  line-height: 1.18;
+  font-size: 0.8125rem;
+  line-height: 1.3;
   text-align: center;
 }
 
@@ -325,6 +339,7 @@ ul {
 
 .people-strip strong {
   color: var(--ink);
+  font-size: 0.875rem;
   font-weight: 650;
 }
 
@@ -345,48 +360,6 @@ ul {
   text-align: center;
 }
 
-
-.date-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem 1.25rem;
-  margin: 0.4rem 0 0.55rem;
-  padding-top: 0.6rem;
-  border-top: 1px solid var(--line);
-}
-
-.date-grid > div {
-  display: flex;
-  flex-direction: column;
-  gap: 0.14rem;
-}
-
-.date-label {
-  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-.date-value {
-  font-size: 1rem;
-  color: var(--ink);
-}
-
-.date-sub {
-  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.72rem;
-  color: var(--muted);
-}
-
-/* A date that has passed. The line-through is on the <s> in the markup; this
-   only drops the contrast, so a lapsed cell reads as background information
-   beside the live ones rather than competing with them. */
-.date-passed {
-  color: var(--muted);
-}
 
 .button {
   display: inline-block;
@@ -415,7 +388,7 @@ ul {
 }
 
 .details-format-heading {
-  margin-top: 1.1rem;
+  margin-top: 1.75rem;
 }
 
 code {
@@ -565,39 +538,29 @@ code {
   text-decoration: underline;
 }
 
-/* Centred in the slot the submit buttons used to hold. Ruled off above because
-   it concerns NeurIPS registration rather than any date of ours. */
-.reg-note {
-  margin-top: 0.85rem;
-  padding-top: 0.8rem;
-  border-top: 1px solid var(--line);
-  text-align: center;
-}
-
-.reg-note p {
-  margin: 0 auto;
-  max-width: 34rem;
-  color: var(--muted);
-  font-size: 0.85rem;
-}
-
 a {
   color: var(--accent);
 }
 
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
 .section {
-  padding: 1rem 0;
+  padding: 1.75rem 0;
   border-top: 1px solid var(--line);
 }
 
 .organizer-section {
-  padding-bottom: 0.4rem;
+  padding-bottom: 1rem;
 }
 
 .two-col {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
+  gap: 1.5rem;
 }
 
 .spacer {
@@ -634,28 +597,31 @@ td:first-child {
 
 .agenda-item {
   display: grid;
-  grid-template-columns: 7.2rem 6.6rem minmax(0, 1fr);
-  gap: 0 1rem;
+  grid-template-columns: 7.5rem 7.5rem minmax(0, 1fr);
+  gap: 0 1.25rem;
   align-items: baseline;
-  padding: 0.5rem 0.6rem;
+  padding: 0.7rem 0.75rem;
   border-bottom: 1px solid var(--line);
 }
 
+/* The start time is the one a reader scans for; the end time recedes. */
 .agenda-time {
-  color: var(--muted);
+  color: var(--ink);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.9375rem;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
+}
+
+.agenda-end {
+  color: var(--muted);
 }
 
 .agenda-kind {
   color: var(--accent);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.9375rem;
+  font-weight: 600;
 }
 
 .agenda-body strong {
@@ -669,16 +635,32 @@ td:first-child {
 
 .agenda-people {
   display: block;
-  margin-top: 0.2rem;
+  margin-top: 0.25rem;
   color: var(--muted);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
 }
 
 .agenda-people b {
-  margin-right: 0.3rem;
+  margin-right: 0.35rem;
   color: var(--ink);
   font-weight: 600;
+}
+
+/* A panel is a question and a line-up, so on a wide screen they sit side by
+   side: the topic on the left, who answers it on the right. */
+.agenda-panel .agenda-body {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 0.3rem 1.75rem;
+}
+
+.agenda-panel .agenda-body strong {
+  grid-row: span 2;
+}
+
+.agenda-panel .agenda-people {
+  margin-top: 0;
 }
 
 .agenda-break {
@@ -697,11 +679,8 @@ td:first-child {
 }
 
 .panel-label {
-  margin: 0.9rem 0 0.55rem;
-  color: var(--accent);
-  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.78rem;
-  font-weight: 700;
+  margin: 2rem 0 1rem;
+  font-size: 1.125rem;
   text-align: center;
 }
 
@@ -710,12 +689,11 @@ td:first-child {
 }
 
 .people-strip .role {
-  margin-top: 0.1rem;
+  margin-top: 0.15rem;
   color: var(--accent);
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  font-size: 0.62rem;
+  font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  font-size: 0.875rem;
+  font-style: italic;
 }
 
 .dates-table {
@@ -732,10 +710,8 @@ td:first-child {
 .program-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.2rem 1.25rem;
-  margin-top: 0.8rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--line);
+  gap: 0.25rem 1.5rem;
+  margin-top: 0.5rem;
 }
 
 footer {
@@ -743,7 +719,7 @@ footer {
   margin: 0 auto;
   padding: 1rem 0 1.6rem;
   border-top: 1px solid var(--line);
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   text-align: center;
 }
 
@@ -784,10 +760,6 @@ footer p:last-child {
     margin-bottom: 0.9rem;
   }
 
-  .date-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .agenda-item {
     grid-template-columns: 6.4rem minmax(0, 1fr);
   }
@@ -805,11 +777,17 @@ footer p:last-child {
     display: none;
   }
 
-  .people-strip.invited,
-  .people-strip.panelists,
-  .people-strip.organizers,
-  .people-strip.advisors {
+  .agenda-panel .agenda-body {
+    display: block;
+  }
+
+  .agenda-panel .agenda-people {
+    margin-top: 0.25rem;
+  }
+
+  .people-strip.organizers {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 18.5rem;    /* two portraits about the size of everyone else's */
   }
 
   .spacer {
@@ -817,6 +795,6 @@ footer p:last-child {
   }
 
   body {
-    font-size: 13.5px;
+    font-size: 15px;
   }
 }
