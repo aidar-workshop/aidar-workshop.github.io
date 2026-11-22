@@ -32,7 +32,6 @@ body {
 }
 
 .kicker,
-.meta,
 .quick-links,
 .subtitle,
 td:first-child,
@@ -132,33 +131,59 @@ ul {
   font-weight: 700;
 }
 
-.meta {
+/* When and where, set larger than the rest of the header because they are
+   what a visitor comes for. The venue changed after it was announced, so it
+   carries a small Update mark. */
+.event-line {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.35rem;
-  margin: 0.7rem 0 1rem;
-  font-size: 0.78rem;
-}
-
-.meta span {
-  padding: 0.18rem 0.45rem;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--wash);
-}
-
-/* A pill whose content changed after it was announced: the accent edge and
-   label mark it as news beside the pills that still stand as first given. */
-.meta .meta-update {
-  border-color: var(--accent);
+  align-items: baseline;
+  gap: 0.2rem 0.65rem;
+  margin: 0.9rem 0 0.15rem;
   color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
 }
 
-.meta-update b {
-  margin-right: 0.3rem;
+.event-sep {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.event-update {
+  position: relative;
+  top: -0.12em;
+  margin-right: 0.45rem;
+  padding: 0.1rem 0.42rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
   color: var(--accent);
+  font-size: 0.7rem;
   font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.event-sub {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.8rem;
+}
+
+/* On a phone the line wraps. Stack the date over the venue rather than leave
+   the separator hanging at the end of the first line. */
+@media (max-width: 560px) {
+  .event-line {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.1rem;
+  }
+
+  .event-sep {
+    display: none;
+  }
 }
 
 .quick-links {
@@ -361,24 +386,6 @@ ul {
    beside the live ones rather than competing with them. */
 .date-passed {
   color: var(--muted);
-}
-
-.cfp-lead {
-  margin: 0 0 0.35rem;
-}
-
-/* Takes the slot the submit links used to hold, and their weight — a reader
-   scanning the call needs to hit this before the submission types. */
-.cfp-closed {
-  margin: 0 0 1rem;
-  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--muted);
-}
-
-.cfp-formatting {
-  margin-top: 1.1rem;
 }
 
 .button {
@@ -720,15 +727,6 @@ td:first-child {
   color: var(--ink);
   font-family: inherit;
   white-space: normal;
-}
-
-.key-list {
-  margin: 0.1rem 0 0;
-  padding-left: 1.1rem;
-}
-
-.key-list li {
-  margin-bottom: 0.3rem;
 }
 
 .program-grid {

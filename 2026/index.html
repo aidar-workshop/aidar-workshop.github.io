@@ -14,9 +14,9 @@
          first image in the document, which is whichever speaker leads the page.
 
          Two cards are built from assets/brand/og-card.html:
-           aidar-og-lineup.png  the invited speakers, used here — the names go
+           aidar-og-lineup.png  the ten speakers, used here — the names go
                                 illegible below about 400px, so a Slack or mobile
-                                unfurl reads as the wordmark plus four faces
+                                unfurl reads as the wordmark plus two rows of faces
            aidar-og.png         the clean card, wordmark only, legible at every
                                 size; use it if the programme card ever dates
          The ?v= is the card's own content hash, stamped by build_og.sh so a
@@ -61,21 +61,17 @@
         </h1>
         <p class="expansion">AI Data Readiness for Scientific Discovery</p>
         <p class="tagline">Data Infrastructure and Benchmarks for Reliable Scientific AI Systems.</p>
-        <div class="meta">
-          <span>One-day in-person workshop</span>
-          <!-- The venue changed after it was announced (NeurIPS moved every
-               Paris workshop off Jussieu), so its pill says so. -->
-          <span class="meta-update"><b>Update &rsaquo;</b>Palais des Congrès, Paris</span>
-          <span>December 12, 2026</span>
-        </div>
+        <!-- When and where, the two things a visitor comes for, set larger than the
+             rest of the header. The venue changed after it was announced (NeurIPS
+             moved every Paris workshop off Jussieu), so it is marked. -->
+        <p class="event-line"><span>December 12, 2026</span><span class="event-sep" aria-hidden="true">&middot;</span><span><span class="event-update">Update &rsaquo;</span>Palais des Congrès, Paris</span></p>
+        <p class="event-sub">One-day in-person workshop &middot; Room 353</p>
         <nav class="quick-links" aria-label="Page sections">
+          <a href="#details">Workshop details</a>
           <a href="#schedule">Schedule</a>
           <a href="#speakers">Speakers</a>
           <a href="#panelists">Panelists</a>
-          <a href="#details">Workshop details</a>
           <a href="#dates">Key dates</a>
-          <a href="#accepted">Accepted papers</a>
-          <a href="#cfp">Call for papers</a>
           <a href="#organizers">Organizers</a>
         </nav>
       </header>
@@ -99,6 +95,45 @@
         </p>
       </section>
 
+      <section class="section" id="details">
+        <h2>Workshop details</h2>
+        <div class="two-col">
+          <div>
+            <h3>Data infrastructure for scientific AI</h3>
+            <p>
+              Scientific data must move from raw measurements into forms that
+              models, retrieval systems, and agents can use: linking files to
+              samples and assay conditions, preserving the steps that produced an
+              analysis-ready dataset, and representing scientific relationships as
+              tables, graphs, or knowledge networks. Topics include scientific
+              foundation models, relational and graph-structured data, multimodal
+              biomedical measurements, workflow systems, and large industrial
+              datasets used for model training and wet-lab feedback.
+            </p>
+          </div>
+          <div>
+            <h3>Evaluations for scientific AI</h3>
+            <p>
+              Scientific AI systems should be tested on tasks that resemble real
+              scientific work: choosing inputs, running analyses, checking
+              controls, interpreting noisy results, and recovering biological or
+              physical conclusions from data. Topics include biological reasoning,
+              practical data analysis, retrieval over structured scientific
+              knowledge, multimodal biomedical data, failure analysis, and studies
+              of where performance changes across assays, platforms, or workflows.
+            </p>
+          </div>
+        </div>
+
+        <h3 class="details-format-heading">Format</h3>
+        <div class="program-grid" id="program">
+          <p><strong>Structure.</strong> Talks, six spotlights, two moderated panels, Poster Sessions I and II, and a fireside chat.</p>
+          <p><strong>Talks.</strong> Talks open with scientific data systems and ground the evaluation discussions in biomedical data.</p>
+          <p><strong>Panels.</strong> Panel 1 asks how to build evaluations that approximate real scientific work rather than ranking models on static benchmarks. Panel 2 covers the infrastructure that makes experimental data usable by scientific AI systems.</p>
+          <p><strong>Spotlights.</strong> Six accepted papers are presented as 15-minute spotlights. Accepted papers with an in-person presenter are presented as posters in Poster Sessions I and II: portrait, 61&nbsp;cm wide &times; 85&nbsp;cm high (see the <a href="https://neurips.cc/Conferences/2026/PosterInstructions">NeurIPS poster instructions</a>).</p>
+        </div>
+      </section>
+
       <section class="section" id="schedule">
         <h2>Schedule</h2>
         <ol class="agenda">
@@ -109,7 +144,7 @@
           <li class="agenda-item"><span class="agenda-time">10:50&ndash;11:05</span><span class="agenda-kind">Talk</span><div class="agenda-body"><strong>Kaeli Rizzo</strong><span class="agenda-aff">Cold Spring Harbor Laboratory</span></div></li>
           <li class="agenda-item"><span class="agenda-time">11:05&ndash;11:20</span><span class="agenda-kind">Talk</span><div class="agenda-body"><strong>Eric Durand</strong><span class="agenda-aff">Rivercell</span></div></li>
           <li class="agenda-item"><span class="agenda-time">11:20&ndash;11:50</span><span class="agenda-kind">Spotlights</span><div class="agenda-body">Two accepted papers, 15 minutes each</div></li>
-          <li class="agenda-item agenda-panel"><span class="agenda-time">11:50&ndash;12:30</span><span class="agenda-kind">Panel 1</span><div class="agenda-body"><strong>Benchmarking AI on practical biology</strong><span class="agenda-people"><b>Moderator</b> Chris Zou (LatchBio)</span><span class="agenda-people"><b>Panelists</b> Pablo Meyer Rojas, Jon Laurent, Karin Hrovatin, Hasan Poonawala</span></div></li>
+          <li class="agenda-item agenda-panel"><span class="agenda-time">11:50&ndash;12:30</span><span class="agenda-kind">Panel 1</span><div class="agenda-body"><strong>Benchmarking AI on practical biology</strong><span class="agenda-people"><b>Moderator</b> Chris Zou (LatchBio)</span><span class="agenda-people"><b>Panelists</b> Pablo Meyer Rojas, Karin Hrovatin, Hasan Poonawala, Jon Laurent</span></div></li>
           <li class="agenda-item agenda-break"><span class="agenda-time">12:30&ndash;13:30</span><span class="agenda-kind">Break</span><div class="agenda-body">Lunch</div></li>
           <li class="agenda-item"><span class="agenda-time">13:30&ndash;13:50</span><span class="agenda-kind">Talk</span><div class="agenda-body"><strong>Kexin Huang</strong><span class="agenda-aff">Phylo</span></div></li>
           <li class="agenda-item"><span class="agenda-time">13:50&ndash;14:10</span><span class="agenda-kind">Talk</span><div class="agenda-body"><strong>Laura Martens</strong><span class="agenda-aff">Bioptimus</span></div></li>
@@ -179,12 +214,12 @@
         <h3 class="panel-label">Panel 1: Benchmarking AI on practical biology</h3>
           <div class="people-strip panelists">
             <figure>
-              <img src="assets/panelists/pablo-meyer-rojas.jpg" alt="Pablo Meyer Rojas">
-              <figcaption><strong><a href="https://research.ibm.com/people/pablo-meyer-rojas">Pablo Meyer Rojas</a></strong><span>IBM Research / DREAM-BEACON</span></figcaption>
-            </figure>
-            <figure>
               <img src="assets/panelists/chris-zou.jpg" alt="Chris Zou">
               <figcaption><strong><a href="https://www.chriswzou.com/">Chris Zou</a></strong><span>LatchBio</span><span class="role">Moderator</span></figcaption>
+            </figure>
+            <figure>
+              <img src="assets/panelists/pablo-meyer-rojas.jpg" alt="Pablo Meyer Rojas">
+              <figcaption><strong><a href="https://research.ibm.com/people/pablo-meyer-rojas">Pablo Meyer Rojas</a></strong><span>IBM Research / DREAM-BEACON</span></figcaption>
             </figure>
             <figure>
               <img src="assets/panelists/karin-hrovatin.jpg" alt="Karin Hrovatin">
@@ -202,6 +237,10 @@
         <h3 class="panel-label">Panel 2: Engineering assay data systems that models and agents can use</h3>
           <div class="people-strip panelists">
             <figure>
+              <img src="assets/panelists/ernst-schmid.jpg" alt="Ernst Schmid">
+              <figcaption><strong>Ernst Schmid</strong><span>Manifold Bio</span><span class="role">Moderator</span></figcaption>
+            </figure>
+            <figure>
               <img src="assets/panelists/james-mcgann.jpg" alt="James McGann">
               <figcaption><strong><a href="https://www.linkedin.com/in/jpmcga/">James McGann</a></strong><span>AtlasXomics</span></figcaption>
             </figure>
@@ -213,50 +252,7 @@
               <img src="assets/panelists/stefan-harrer.jpg" alt="Stefan Harrer">
               <figcaption><strong><a href="https://www.linkedin.com/in/stefanharrer/">Stefan Harrer</a></strong><span>Sanofi</span></figcaption>
             </figure>
-            <figure>
-              <img src="assets/panelists/ernst-schmid.jpg" alt="Ernst Schmid">
-              <figcaption><strong>Ernst Schmid</strong><span>Manifold Bio</span><span class="role">Moderator</span></figcaption>
-            </figure>
           </div>
-      </section>
-
-      <section class="section" id="details">
-        <h2>Workshop details</h2>
-        <div class="two-col">
-          <div>
-            <h3>Data infrastructure for scientific AI</h3>
-            <p>
-              Scientific data must move from raw measurements into forms that
-              models, retrieval systems, and agents can use: linking files to
-              samples and assay conditions, preserving the steps that produced an
-              analysis-ready dataset, and representing scientific relationships as
-              tables, graphs, or knowledge networks. Topics include scientific
-              foundation models, relational and graph-structured data, multimodal
-              biomedical measurements, workflow systems, and large industrial
-              datasets used for model training and wet-lab feedback.
-            </p>
-          </div>
-          <div>
-            <h3>Evaluations for scientific AI</h3>
-            <p>
-              Scientific AI systems should be tested on tasks that resemble real
-              scientific work: choosing inputs, running analyses, checking
-              controls, interpreting noisy results, and recovering biological or
-              physical conclusions from data. Topics include biological reasoning,
-              practical data analysis, retrieval over structured scientific
-              knowledge, multimodal biomedical data, failure analysis, and studies
-              of where performance changes across assays, platforms, or workflows.
-            </p>
-          </div>
-        </div>
-
-        <h3 class="details-format-heading">Format</h3>
-        <div class="program-grid" id="program">
-          <p><strong>Structure.</strong> Invited talks, short talks, six spotlights, two moderated panels, two poster sessions, and a fireside chat.</p>
-          <p><strong>Talks.</strong> Invited talks open with scientific data systems and ground the evaluation discussions in biomedical data.</p>
-          <p><strong>Panels.</strong> Panel 1 asks how to build evaluations that approximate real scientific work rather than ranking models on static benchmarks. Panel 2 covers the infrastructure that makes experimental data usable by scientific AI systems.</p>
-          <p><strong>Contributed work.</strong> Six accepted papers are presented as 15-minute spotlights. Accepted papers with an in-person presenter are presented as posters during the two poster sessions.</p>
-        </div>
       </section>
 
       <section class="section key-dates" id="dates">
@@ -294,71 +290,6 @@
              NeurIPS Paris homepage. -->
         <div class="reg-note">
           <p>General registration for NeurIPS Paris has sold out.</p>
-        </div>
-      </section>
-
-      <!-- What accepted authors were sent by email, kept here so the deadline
-           and the poster size can be checked without digging out the message. -->
-      <section class="section" id="accepted">
-        <h2>Accepted papers</h2>
-        <div class="two-col">
-          <div>
-            <h3>Camera-ready</h3>
-            <ul class="key-list">
-              <li>Upload the final paper through OpenReview by <s class="date-passed">November 20, 2026, 11:59 p.m. AoE</s> (the deadline has passed).</li>
-              <li>Papers may be extended to 9 pages, excluding references and appendices.</li>
-              <li>Use the official <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook">NeurIPS 2026 formatting guidelines</a>.</li>
-              <li>Please address relevant reviewer feedback in the final version.</li>
-              <li>AIDaR is non-archival: accepted papers will not appear in the NeurIPS proceedings.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Posters</h3>
-            <ul class="key-list">
-              <li>Accepted papers with an in-person presenter are presented as posters.</li>
-              <li>Format: <strong>portrait, 61 cm (W) &times; 85 cm (H)</strong>.</li>
-              <li>See the <a href="https://neurips.cc/Conferences/2026/PosterInstructions">NeurIPS 2026 poster instructions</a> for printing and other details.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="cfp">
-        <h2>Call for papers</h2>
-        <p class="cfp-lead">
-          We invite technical papers, benchmarks and evaluations, data-system
-          reports, workflow and tool demos, and failure analyses. Submissions
-          should connect data organization or evaluation design to downstream
-          model or agent behavior on scientific tasks.
-        </p>
-        <!-- The call stays up after the deadline as a record of what was asked
-             for, so it has to say plainly that it is no longer open. Sits in the
-             slot the submit links used to occupy. -->
-        <p class="cfp-closed">Submissions are closed</p>
-        <div class="two-col">
-          <div>
-            <h3>Submission types</h3>
-            <p>
-              <strong>Full papers (up to 8 pages)</strong> present complete work:
-              a scientific data system, benchmark, or evaluation, with methods,
-              results, and analysis.
-            </p>
-            <p>
-              <strong>Short papers (up to 4 pages)</strong> present focused
-              contributions, work in progress, position pieces, or tool and
-              dataset demos.
-            </p>
-          </div>
-          <div>
-            <h3>Formatting and review</h3>
-            <ul class="key-list">
-              <li>Papers must use the <a href="https://neurips.cc/Conferences/2026/CallForPapers">NeurIPS 2026 style files</a>; references and appendices are excluded from the page limit.</li>
-              <li>Reviewing is double-blind; anonymize the submission and any linked material.</li>
-              <li>Disclose any use of large language models and their role.</li>
-              <li>The workshop is non-archival.</li>
-              <li>OpenReview is the official submission system. You may optionally add a checked, machine-readable copy of your project through <a href="https://submityour.work/">AIDaRS</a>, our GitHub review pilot.</li>
-            </ul>
-          </div>
         </div>
       </section>
 
