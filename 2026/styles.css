@@ -20,7 +20,7 @@ body {
 }
 
 .page {
-  width: min(1040px, calc(100% - 2rem));
+  width: min(900px, calc(100% - 2rem));
   margin: 0 auto;
   padding: 1.25rem 0 2rem;
 }
@@ -186,9 +186,8 @@ ul {
   text-decoration: underline;
 }
 
-/* The vision reads like a paper's abstract: centred, and kept to a measure of
-   about 75 characters so it can be read rather than scanned. The section after
-   it draws the rule below. */
+/* The vision runs the full width of the column, the same width as every other
+   section and as the header. The section after it draws the rule below. */
 .abstract-block {
   padding: 1.25rem 0 1.1rem;
   border-top: 1px solid var(--line);
@@ -199,8 +198,7 @@ ul {
 }
 
 .abstract-block p {
-  max-width: 34rem;
-  margin: 0 auto 0.7rem;
+  margin-bottom: 0.7rem;
 }
 
 .abstract-block p:last-child {
@@ -213,9 +211,10 @@ ul {
 }
 
 /* Two rows, each its own strip: the four invited talks, set larger, then the
-   six short talks. Six 132px portraits take 872px with the gaps, inside the
-   1040px column, so each row stays whole on a desktop and wraps only on
-   narrow screens. */
+   six short talks. Every other portrait on the page is 115px, the width seven
+   organizers get across the 900px column; six of them take 770px with the
+   gaps, so each row stays whole on a desktop and wraps only on narrow
+   screens. */
 .people-strip.invited {
   display: flex;
   flex-wrap: wrap;
@@ -227,11 +226,11 @@ ul {
 }
 
 .people-strip.invited figure {
-  width: 132px;
+  width: 115px;
 }
 
 .people-strip.invited.lead figure {
-  width: 160px;
+  width: 140px;
 }
 
 .people-strip.advisors {
@@ -243,12 +242,12 @@ ul {
 }
 
 .people-strip.advisors figure {
-  width: 132px;
+  width: 115px;
 }
 
 /* The panelists are listed panel by panel — five on the first panel, four on
    the second — and the width is set so each panel takes a row of its own.
-   760px fits five 132px portraits (724px with the gaps) but not six (872px).
+   760px fits five 115px portraits (639px with the gaps) but not six (770px).
    The width has to be revisited whenever a panel's line-up changes. */
 .people-strip.panelists {
   display: flex;
@@ -259,7 +258,7 @@ ul {
 }
 
 .people-strip.panelists figure {
-  width: 132px;
+  width: 115px;
 }
 
 .people-strip.organizers {
@@ -688,7 +687,7 @@ td:first-child {
 }
 
 footer {
-  width: min(1040px, calc(100% - 2rem));
+  width: min(900px, calc(100% - 2rem));
   margin: 0 auto;
   padding: 1rem 0 1.6rem;
   border-top: 1px solid var(--line);
