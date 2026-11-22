@@ -15,8 +15,8 @@ body {
   color: var(--ink);
   background: #fff;
   font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
-  font-size: 16px;
-  line-height: 1.6;
+  font-size: 14px;
+  line-height: 1.5;
 }
 
 .page {
@@ -78,19 +78,19 @@ h1 {
 }
 
 h2 {
-  margin: 0 0 1rem;
-  font-size: 1.5rem;
+  margin: 0 0 0.7rem;
+  font-size: 1.22rem;
   line-height: 1.2;
 }
 
 h3 {
-  margin: 1.1rem 0 0.35rem;
-  font-size: 1.125rem;
-  line-height: 1.3;
+  margin: 0.9rem 0 0.3rem;
+  font-size: 1rem;
+  line-height: 1.25;
 }
 
 p {
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.6rem;
 }
 
 ul {
@@ -136,7 +136,7 @@ ul {
 .tagline {
   margin-bottom: 0.35rem;
   color: var(--muted);
-  font-size: 1.125rem;
+  font-size: 1.1rem;
 }
 
 .subtitle {
@@ -145,60 +145,36 @@ ul {
   font-weight: 700;
 }
 
-/* When and where: the two things a visitor comes for, so after the title they
-   are the largest type in the header, each on its own line. The venue changed
-   after it was announced, so it carries an Update mark; it links to the map. */
+/* When and where: two plain lines at the size of the tagline above them. The
+   venue changed after it was announced, so the location carries an Update
+   mark in the accent colour. */
 .event {
-  margin: 1.5rem 0 1.25rem;
-  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin: 0.85rem 0 1rem;
 }
 
-.event-date,
-.event-venue {
+.event p {
   margin: 0;
-  color: var(--ink);
-  font-size: 1.375rem;
+  font-size: 1.1rem;
+  line-height: 1.45;
+}
+
+.event b {
   font-weight: 600;
-  line-height: 1.35;
-}
-
-.event-venue a {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-color: var(--line);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.2em;
-}
-
-.event-venue a:hover {
-  text-decoration-color: var(--accent);
 }
 
 .event-update {
-  position: relative;
-  top: -0.15em;
-  margin-right: 0.5rem;
-  padding: 0.12rem 0.5rem;
-  border: 1px solid var(--accent);
-  border-radius: 999px;
+  margin-right: 0.4rem;
   color: var(--accent);
-  font-size: 0.75rem;
   font-weight: 700;
-}
-
-.event-sub {
-  margin: 0.5rem 0 0;
-  color: var(--muted);
-  font-size: 0.875rem;
 }
 
 .quick-links {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.35rem 1.25rem;
-  margin: 0 0 1.75rem;
-  font-size: 0.9375rem;
+  gap: 0.3rem 1.1rem;
+  margin: 0 0 1.25rem;
+  font-size: 0.875rem;
 }
 
 .quick-links a {
@@ -214,7 +190,7 @@ ul {
    about 75 characters so it can be read rather than scanned. The section after
    it draws the rule below. */
 .abstract-block {
-  padding: 1.75rem 0 1.6rem;
+  padding: 1.25rem 0 1.1rem;
   border-top: 1px solid var(--line);
 }
 
@@ -223,8 +199,8 @@ ul {
 }
 
 .abstract-block p {
-  max-width: 38rem;
-  margin: 0 auto 0.85rem;
+  max-width: 34rem;
+  margin: 0 auto 0.7rem;
 }
 
 .abstract-block p:last-child {
@@ -323,11 +299,11 @@ ul {
 }
 
 .people-strip figcaption {
-  margin-top: 0.55rem;
+  margin-top: 0.4rem;
   color: var(--muted);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.8125rem;
-  line-height: 1.3;
+  font-size: 0.72rem;
+  line-height: 1.25;
   text-align: center;
 }
 
@@ -339,7 +315,6 @@ ul {
 
 .people-strip strong {
   color: var(--ink);
-  font-size: 0.875rem;
   font-weight: 650;
 }
 
@@ -388,7 +363,7 @@ ul {
 }
 
 .details-format-heading {
-  margin-top: 1.75rem;
+  margin-top: 1.25rem;
 }
 
 code {
@@ -549,7 +524,7 @@ a:focus-visible {
 }
 
 .section {
-  padding: 1.75rem 0;
+  padding: 1.25rem 0;
   border-top: 1px solid var(--line);
 }
 
@@ -560,7 +535,7 @@ a:focus-visible {
 .two-col {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
+  gap: 1.25rem;
 }
 
 .spacer {
@@ -597,10 +572,10 @@ td:first-child {
 
 .agenda-item {
   display: grid;
-  grid-template-columns: 7.5rem 7.5rem minmax(0, 1fr);
-  gap: 0 1.25rem;
+  grid-template-columns: 6.6rem 6.6rem minmax(0, 1fr);
+  gap: 0 1rem;
   align-items: baseline;
-  padding: 0.7rem 0.75rem;
+  padding: 0.55rem 0.6rem;
   border-bottom: 1px solid var(--line);
 }
 
@@ -608,7 +583,7 @@ td:first-child {
 .agenda-time {
   color: var(--ink);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -620,7 +595,7 @@ td:first-child {
 .agenda-kind {
   color: var(--accent);
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   font-weight: 600;
 }
 
@@ -679,8 +654,8 @@ td:first-child {
 }
 
 .panel-label {
-  margin: 2rem 0 1rem;
-  font-size: 1.125rem;
+  margin: 1.25rem 0 0.7rem;
+  font-size: 1rem;
   text-align: center;
 }
 
@@ -689,11 +664,9 @@ td:first-child {
 }
 
 .people-strip .role {
-  margin-top: 0.15rem;
+  margin-top: 0.1rem;
   color: var(--accent);
-  font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
-  font-size: 0.875rem;
-  font-style: italic;
+  font-weight: 600;
 }
 
 .dates-table {
@@ -710,8 +683,8 @@ td:first-child {
 .program-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.25rem 1.5rem;
-  margin-top: 0.5rem;
+  gap: 0.2rem 1.25rem;
+  margin-top: 0.4rem;
 }
 
 footer {
@@ -795,6 +768,6 @@ footer p:last-child {
   }
 
   body {
-    font-size: 15px;
+    font-size: 13.5px;
   }
 }
