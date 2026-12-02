@@ -659,6 +659,16 @@ td:first-child {
   text-decoration: underline;
 }
 
+/* Links inside the schedule (talk and paper titles, the poster sessions) read
+   as part of the line until pointed at. */
+.agenda-body a {
+  text-decoration: none;
+}
+
+.agenda-body a:hover {
+  text-decoration: underline;
+}
+
 /* A spotlight session lists its papers in running order, each title followed
    by whoever presents it. */
 .agenda-papers {
@@ -718,6 +728,46 @@ td:first-child {
 
 .talk-body p:last-child {
   margin-bottom: 0;
+}
+
+/* The accepted papers: one per row, alphabetical by title, each title linking
+   to its NeurIPS page; a spotlight paper also names its session. */
+.paper-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.paper {
+  padding: 0.6rem 0.6rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.paper a {
+  display: block;
+  max-width: 46em;
+  font-weight: 600;
+  text-decoration: none;
+  text-wrap: pretty;
+}
+
+.paper a:hover {
+  text-decoration: underline;
+}
+
+.paper-authors,
+.paper-note {
+  display: block;
+  max-width: 46em;
+  margin-top: 0.15rem;
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 0.875rem;
+}
+
+.paper-note {
+  color: var(--accent);
 }
 
 /* Speakers and panelists are sections like the rest, with their portraits
