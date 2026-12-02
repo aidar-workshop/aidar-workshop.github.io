@@ -659,6 +659,19 @@ td:first-child {
   text-decoration: underline;
 }
 
+/* A spotlight session lists its papers in running order, each title followed
+   by whoever presents it. */
+.agenda-papers {
+  margin: 0.2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agenda-papers li {
+  margin-top: 0.3rem;
+  text-wrap: pretty;
+}
+
 /* The abstracts page: one talk per row, its time in the schedule's own left
    column, the abstract held to a readable measure. Arriving from a schedule
    link tints the talk that was asked for. */
