@@ -744,16 +744,23 @@ td:first-child {
   border-bottom: 1px solid var(--line);
 }
 
-.paper a {
+.paper-title {
   display: block;
   max-width: 46em;
   font-weight: 600;
-  text-decoration: none;
   text-wrap: pretty;
 }
 
-.paper a:hover {
+.paper-title a {
+  text-decoration: none;
+}
+
+.paper-title a:hover {
   text-decoration: underline;
+}
+
+.paper-oral {
+  color: var(--ink);
 }
 
 .paper-authors,
