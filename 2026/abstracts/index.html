@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Abstracts: AIDaR at NeurIPS 2026</title>
+    <meta
+      name="description"
+      content="Titles and abstracts of the invited talks at the AIDaR workshop, NeurIPS 2026, Paris, Saturday, December 12, 2026."
+    >
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero" id="top">
+        <p class="kicker">NeurIPS 2026 Workshop</p>
+        <h1>Abstracts</h1>
+        <p class="tagline">Invited talks, in the order of the day.</p>
+        <nav class="quick-links" aria-label="Pages">
+          <a href="../">Workshop home</a>
+          <a href="../#schedule">Schedule</a>
+        </nav>
+      </header>
+
+      <section class="talks" aria-label="Invited talks">
+      <article class="talk" id="max-welling">
+        <p class="talk-when">09:05<span class="agenda-end">&ndash;09:30</span></p>
+        <div class="talk-body">
+          <h2>The Data Flywheel in Materials Science</h2>
+          <p class="talk-speaker"><strong>Max Welling</strong><span class="agenda-aff">University of Amsterdam</span></p>
+          <p>I will argue that we may be at the beginning of a new paradigm of scientific discovery based on agentic AI combined with ab initio simulation of physical processes. We envision a system where simulations generate data to train neural surrogate models that in turn will accelerate simulations. The result will be an active learning framework where accurate data is acquired when the surrogate model is uncertain about its predictions. We will argue this hybrid approach can accelerate scientific discovery, for instance the search for new drugs, and materials.</p>
+        </div>
+      </article>
+
+      <article class="talk" id="xinyi-zhang">
+        <p class="talk-when">09:30<span class="agenda-end">&ndash;09:50</span></p>
+        <div class="talk-body">
+          <h2>Beyond model scaling: generalizable cellular modeling via information alignment and disentanglement</h2>
+          <p class="talk-speaker"><strong>Xinyi Zhang</strong><span class="agenda-aff">Aithyra</span></p>
+          <p>Predicting single-cell responses to genetic perturbations could reveal the vast combinatorial space of perturbations and cellular contexts that is infeasible to measure experimentally, yet current deep learning models generalize poorly and often fail to outperform simple baselines. Here we demonstrate that generalizability in perturbation prediction requires identifying and representing distinct components of cellular response rather than on increasing model complexity alone. We introduce a decomposition framework that explicitly separates transcriptional responses into global, perturbation-specific, cell-line-specific, and perturbation-by-cell-line interaction components. Guided by our framework, we demonstrate that simple linear or multilayer perceptron (MLP) based models could outperform state-of-the-art architectures across multiple generalization settings, including unseen cell lines and combinations of unseen perturbations. Our framework shows that generalization depends primarily on matching biological information to the response components, rather than on model complexity alone, and that additional modalities can provide informative biological priors to perturbation prediction. We therefore ask how to integrate multimodal datasets more broadly to inform experimental design. We present APOLLO, an autoencoder with a partially overlapping latent space that distinguishes between shared information captured by multiple modalities and modality-specific information. Together, these works provide a principled basis for designing and evaluating generalizable cellular models through latent disentanglement and biological information alignment.</p>
+        </div>
+      </article>
+
+      <article class="talk" id="kaeli-rizzo">
+        <p class="talk-when">11:15<span class="agenda-end">&ndash;11:30</span></p>
+        <div class="talk-body">
+          <h2>The scientific paper needs an uncertainty layer</h2>
+          <p class="talk-speaker"><strong>Kaeli Rizzo</strong><span class="agenda-aff">Cold Spring Harbor Laboratory</span></p>
+          <p>AI assistants and scientific agents increasingly shape how biologists navigate a literature no one can keep up with. They can extract results at scale, but judging what those results establish depends on how the evidence was generated, what alternatives remain, and how far the findings generalize. We argue that AI-ready papers should be machine-assessable, not only machine-readable. We propose an uncertainty layer that keeps these qualifications attached as scientific outputs move beyond the paper. By preserving the boundaries of what the evidence can support, this layer could help scientists use literature-scale AI for more reliable scientific judgment.</p>
+        </div>
+      </article>
+
+      <article class="talk" id="eric-durand">
+        <p class="talk-when">11:30<span class="agenda-end">&ndash;11:45</span></p>
+        <div class="talk-body">
+          <h2>What data would train a useful virtual cell?</h2>
+          <p class="talk-speaker"><strong>Eric Durand</strong><span class="agenda-aff">Rivercell</span></p>
+          <p>The AI Virtual Cell, a world model designed to predict how a living cell will respond to treatments, is a missing capability in automated, in silico drug discovery. This forward-looking talk examines why current benchmarks motivate richer training data: broader biological contexts, complementary imaging and molecular readouts, and cell histories linked to molecular outcomes. We review evidence that biological models benefit from scale and complementary modalities, then propose a roadmap for establishing scaling laws for treatment-response prediction.</p>
+        </div>
+      </article>
+
+      <article class="talk" id="kexin-huang">
+        <p class="talk-when">13:45<span class="agenda-end">&ndash;14:00</span></p>
+        <div class="talk-body">
+          <h2>Exploring the Frontier of Agentic Drug Discovery</h2>
+          <p class="talk-speaker"><strong>Kexin Huang</strong><span class="agenda-aff">Phylo</span></p>
+          <p>AI agents are beginning to reshape how biomedical research is conducted. In this talk, we will look toward the frontier of agentic science: autonomous swarms of agents that curate and integrate scientific data, generate and test hypotheses, discover new insights, and train the next generation of AI-for-biology models.</p>
+        </div>
+      </article>
+
+      <article class="talk" id="laura-martens">
+        <p class="talk-when">14:00<span class="agenda-end">&ndash;14:15</span></p>
+        <div class="talk-body">
+          <h2>From multimodal data to spatial biomarker discovery: Building and evaluating foundation models for biology</h2>
+          <p class="talk-speaker"><strong>Laura Martens</strong><span class="agenda-aff">Bioptimus</span></p>
+          <p>Training multimodal foundation models for biology requires turning heterogeneous biomedical measurements, including histopathology slides, spatial and bulk transcriptomics, and clinical metadata, into harmonized datasets that models can train on at scale. In this talk, I will first discuss the multimodal data landscape at Bioptimus and the practical challenges of making these diverse assays usable for model training. I will then turn to how we evaluate our latest multimodal foundation model, M-Optimus-1. Beyond direct prediction metrics on held-out spatial transcriptomics data, where technical noise sets practical ceilings, we test whether multimodal training improves generalization and whether predicted spatial signatures are useful in practice. Through an ovarian cancer case study, I will show how we assess predicted tumor microenvironment features and cell-type co-localization against treatment response in a retrospective H&amp;E cohort.</p>
+        </div>
+      </article>
+
+      <article class="talk" id="pooja-rao">
+        <p class="talk-when">17:15<span class="agenda-end">&ndash;17:35</span></p>
+        <div class="talk-body">
+          <h2>Lessons from Running Agentic AI Pipelines in the Loop with a Molecular Biology Lab</h2>
+          <p class="talk-speaker"><strong>Pooja Rao</strong><span class="agenda-aff">Google Research</span></p>
+          <p>Frontier AI systems hold immense potential to navigate large molecular design spaces, especially when operating in agentic mode with the ability to combine tool use with literature search and grounding. Realizing this promise requires placing agentic systems in a closed loop with the wet lab to run iterative design-test cycles.</p>
+          <p>Using protein-binding aptamers as a sandbox, we demonstrate how current systems ingest and reason about rich quantitative readouts as well as metadata and experimental conditions. Inspecting model thinking traces illustrates how agents diagnose failure modes like cross-reactivity, navigate atypical structural spaces, and propose adjustments to wet-lab protocols. Across multiple rounds, feeding laboratory data back to the design pipelines steadily improved hit rates and evolved candidate designs with minimal human intervention.</p>
+          <p>Finally, we explore how upstream data curation requirements shift with the rapid evolution of agentic model capabilities.</p>
+        </div>
+      </article>
+      </section>
+    </main>
+
+    <footer>
+      <p class="footer-contact">
+        <a href="mailto:aidar.neurips.2026.paris@gmail.com">aidar.neurips.2026.paris@gmail.com</a>
+      </p>
+      <p class="footer-links">
+        <a href="https://www.linkedin.com/company/aidar-workshop-at-neurips-2026-paris/about/">LinkedIn</a>
+        <a href="https://x.com/aidarneurips26p">X</a>
+        <a href="https://bsky.app/profile/aidar-neurips2026.bsky.social">Bluesky</a>
+      </p>
+      <p><a href="../">AIDaR at NeurIPS 2026</a></p>
+    </footer>
+
+  </body>
+</html>
