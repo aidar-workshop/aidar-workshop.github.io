@@ -799,6 +799,81 @@ td:first-child {
   font-weight: 600;
 }
 
+.bio-open,
+.bio-close {
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+}
+
+.bio-open {
+  padding: 0.3rem 0.25rem;
+  border: 0;
+  background: transparent;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.bio-open:focus-visible,
+.bio-close:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.person-bio {
+  width: min(36rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: clamp(1.1rem, 4vw, 2rem);
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: white;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.person-bio::backdrop {
+  background: rgb(32 33 36 / 45%);
+}
+
+.person-bio header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.person-bio h3 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.person-bio > p:last-child {
+  margin-bottom: 0;
+}
+
+.bio-affiliation,
+.bio-close {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.85rem;
+}
+
+.bio-affiliation {
+  margin: 0;
+  color: var(--muted);
+}
+
+.bio-close {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--wash);
+}
+
 .dates-table {
   margin-bottom: 0.55rem;
 }
